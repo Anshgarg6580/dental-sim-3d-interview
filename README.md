@@ -1,28 +1,50 @@
-# DentalSim 3D — interview prototype
+# Ansh Garg · Software Developer Portfolio
 
-This repository contains a local training dashboard prototype and a Unity source project for demonstrating a guided dental study workflow.
+<p align="center">
+  <img src="https://img.shields.io/badge/Unity-2022.3-black?logo=unity" alt="Unity 2022.3" />
+  <img src="https://img.shields.io/badge/C%23-Interactive%20simulations-512BD4?logo=csharp" alt="C sharp" />
+  <img src="https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?logo=javascript&logoColor=111" alt="Vanilla JavaScript" />
+  <img src="https://img.shields.io/badge/Status-Learning%20projects-159D8A" alt="Learning projects" />
+</p>
 
-## Run the browser demo
+Hi, I’m Ansh, a fresher building interactive software prototypes with Unity, C#, JavaScript, HTML, and CSS. This repository collects small projects that demonstrate practical UI, state, interaction, and 3D modeling work.
 
-Open [`dental-ar-vr-simulator/dashboard.html`](dental-ar-vr-simulator/dashboard.html) in a current desktop browser. It runs locally and does not need a server or CDN.
+## Projects
 
-Demo login:
+| Project | What it demonstrates | Try it |
+|---|---|---|
+| **DentalSim 3D** | Guided dental study flow, interactive procedural molar, instrument steps, cutaway view, and local demo progress | [Live demo](https://anshgarg6580.github.io/dental-sim-3d-interview/) · [Source](dental-ar-vr-simulator/) |
+| **StudyFlow** | Task CRUD, filters, progress summary, and browser storage | [Live demo](https://anshgarg6580.github.io/dental-sim-3d-interview/studyflow/) · [Project notes](projects/STUDYFLOW.md) |
+| **Budget Board** | Expense entry, category totals, date filters, and CSV export | [Live demo](https://anshgarg6580.github.io/dental-sim-3d-interview/budget-board/) · [Project notes](projects/BUDGET-BOARD.md) |
+
+## DentalSim 3D demo access
 
 - Email: `student@dentalsim.demo`
 - Password: `Smile2026!`
 
-Use Mirror to inspect, Probe to assess the marked area, and Drill to complete simulated cleaning. Drag the tooth to orbit, use the wheel or plus/minus buttons to zoom, and use the cutaway control to view the study layers. The login is a client-side demo check, not production authentication.
+This is a client-side demonstration login. It is not real user authentication and must not be used to protect private data. The model and training interactions are illustrative and are not clinical guidance. “Immersive view” is a fullscreen desktop layout; headset VR and AR passthrough are not implemented.
 
-## Unity project
+## Run locally
 
-Open [`DentalSim3D_Unity`](DentalSim3D_Unity) with Unity 2022.3 LTS. Use **DentalSim → Phase 2 → Create Dental Environment Scene**, then **DentalSim → Phase 3 → Add Selection, Camera & Instruments**. The sculpted training target is generated from mesh rings; the project does not need an imported tooth asset. See the [Unity setup notes](DentalSim3D_Unity/README.md) and [Phase 3 interaction notes](DentalSim3D_Unity/PHASE-3.md).
+Open `dental-ar-vr-simulator/dashboard.html` in a current desktop browser. It is self-contained and works from a local file. The StudyFlow and Budget Board pages are also standalone HTML files in `docs/` and need no package install.
 
-## Project map
+For the Unity source, open `DentalSim3D_Unity/` with Unity 2022.3 LTS and follow its [setup notes](DentalSim3D_Unity/README.md). The procedural training model is generated in C#; it does not require an imported tooth asset.
 
-- `dental-ar-vr-simulator/` — browser dashboard, training flow, and demo notes.
-- `DentalSim3D_Unity/` — Unity project source, editor scene generators, and C# interaction code.
-- `INTERVIEW-3D-EXPLANATION.md` — model, gesture, architecture, and interview walkthrough.
+## Repository map
 
-## Scope
+```text
+DentalSim3D_Unity/             Unity scene generators and interaction scripts
+dental-ar-vr-simulator/        DentalSim browser prototype and interview notes
+docs/                          GitHub Pages entry point and browser demos
+projects/                      Feature notes for the portfolio demos
+INTERVIEW-3D-EXPLANATION.md    Architecture and interview walkthrough
+```
 
-This is an educational interview prototype. The browser “immersive” mode is a fullscreen layout, not headset VR. The Unity project has 3D geometry and desktop/touch camera gestures, but it does not yet include OpenXR, headset controller input, hand tracking, or AR camera passthrough. The anatomy and cleaning steps are illustrative and are not clinical guidance.
+## Learning focus
+
+- Build UI flows and keep state changes understandable.
+- Separate interaction input, model state, and visual feedback.
+- Make small browser prototypes usable with mouse, touch, and keyboard.
+- Document what a prototype can and cannot demonstrate.
+
+Feedback and beginner-friendly suggestions are welcome.
